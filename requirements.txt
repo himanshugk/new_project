@@ -7,3 +7,4 @@ python-dotenv
 loguru
 pytest
 requests
+pydantic-settings
